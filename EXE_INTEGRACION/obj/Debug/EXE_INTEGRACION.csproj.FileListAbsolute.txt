@@ -1,0 +1,31 @@
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\EXE_INTEGRACION.exe.config
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\EXE_INTEGRACION.exe
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\EXE_INTEGRACION.pdb
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\log4net.dll
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\Newtonsoft.Json.dll
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\RestSharp.dll
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\log4net.xml
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\Newtonsoft.Json.xml
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\RestSharp.xml
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.AssemblyReference.cache
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\Interop.SAPbobsCOM.dll
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.ResolveComReference.cache
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.CoreCompileInputs.cache
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.CopyComplete
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.exe
+D:\Projects Steven\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.pdb
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\EXE_INTEGRACION.exe.config
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\EXE_INTEGRACION.exe
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\EXE_INTEGRACION.pdb
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\log4net.dll
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\RestSharp.dll
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\log4net.xml
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\RestSharp.xml
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.ResolveComReference.cache
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.CopyComplete
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.exe
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.pdb

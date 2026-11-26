@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{43942579-BA2E-4BC9-B357-822081C6B5E4}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>EXE_INTEGRACION</RootNamespace>
+    <AssemblyName>EXE_INTEGRACION</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="log4net, Version=2.0.17.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\packages\log4net.2.0.17\lib\net45\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp, Version=106.11.7.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>..\packages\RestSharp.106.11.7\lib\net452\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BDComun.cs" />
+    <Compile Include="Data\RmsItemRepository.cs" />
+    <Compile Include="Data\RmsRepository.cs" />
+    <Compile Include="Data\RmsVoucherRepository.cs" />
+    <Compile Include="Models\GoodsReceiptReserveInvoiceData.cs" />
+    <Compile Include="Models\GoodsReceiptReserveInvoiceLineData.cs" />
+    <Compile Include="Models\GoodsReceiptReserveInvoiceResult.cs" />
+    <Compile Include="Models\PurchaseOrderHeader.cs" />
+    <Compile Include="Models\PurchaseOrderLine.cs" />
+    <Compile Include="Models\RMSDownPaymentAddressData.cs" />
+    <Compile Include="Models\RMSDownPaymentCustomerData.cs" />
+    <Compile Include="Models\RMSDownPaymentData.cs" />
+    <Compile Include="Models\RMSDownPaymentLineData.cs" />
+    <Compile Include="Models\RMSDownPaymentPaymentData.cs" />
+    <Compile Include="Models\RmsItemData.cs" />
+    <Compile Include="Models\RmsVoucherData.cs" />
+    <Compile Include="Models\SapDocumentResult.cs" />
+    <Compile Include="Models\SapGoodsReceiptResult.cs" />
+    <Compile Include="Models\StockTransferData.cs" />
+    <Compile Include="Models\StockTransferLineData.cs" />
+    <Compile Include="Models\StockTransferResult.cs" />
+    <Compile Include="Models\VoucherHeader.cs" />
+    <Compile Include="Models\VoucherLine.cs" />
+    <Compile Include="Processors\DownPaymentIntegrationProcessor.cs" />
+    <Compile Include="Processors\GoodsReceiptReserveInvoiceIntegrationProcessor.cs" />
+    <Compile Include="Processors\StockTransferIntegrationProcessor.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repositories\GoodsReceiptReserveInvoiceLogRepository.cs" />
+    <Compile Include="Repositories\RMSDownPaymentLogRepository.cs" />
+    <Compile Include="Repositories\RMSDownPaymentRepository.cs" />
+    <Compile Include="Repositories\SapGoodsReceiptReserveInvoiceRepository.cs" />
+    <Compile Include="Repositories\SapStockTransferRepository.cs" />
+    <Compile Include="Repositories\StockTransferLogRepository.cs" />
+    <Compile Include="SAPCONN.cs" />
+    <Compile Include="Sap\SapBusinessPartnerClient.cs" />
+    <Compile Include="Sap\SapDiApiClient.cs" />
+    <Compile Include="Sap\SapDownPaymentClient.cs" />
+    <Compile Include="Sap\SapGoodsReceiptClient.cs" />
+    <Compile Include="Sap\SapGoodsReceiptReserveInvoiceClient.cs" />
+    <Compile Include="Sap\SapItemClient.cs" />
+    <Compile Include="Sap\SapStockTransferClient.cs" />
+    <Compile Include="Services\IntegrationProcessor.cs" />
+    <Compile Include="Services\VoucherIntegrationProcessor.cs" />
+    <Compile Include="WindowsService\IntegrationWindowsService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="SAPbobsCOM">
+      <Guid>{FC8030BE-F5D2-4B8E-8F92-44228FE30100}</Guid>
+      <VersionMajor>10</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
