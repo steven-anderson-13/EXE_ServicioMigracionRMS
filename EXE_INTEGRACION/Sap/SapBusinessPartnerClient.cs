@@ -58,7 +58,7 @@ namespace EXE_INTEGRACION.Sap
                 {
                     cmd.CommandText = @"
                 SELECT COUNT(1)
-                FROM ""TEST_VIALE_261026"".""OCRD""
+                FROM ""SBO_VIALE_PRODUCCION"".""OCRD""
                 WHERE ""CardCode"" = ?
                   AND ""CardType"" = 'C'";
 

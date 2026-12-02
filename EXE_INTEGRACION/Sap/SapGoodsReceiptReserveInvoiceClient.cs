@@ -220,8 +220,8 @@ namespace EXE_INTEGRACION.Sap
                     cmd.CommandText = @"
                 SELECT DISTINCT
                     T2.""Comments"" AS ""RMS_OC""
-                FROM ""TEST_VIALE_261026"".""PCH1"" T1
-                INNER JOIN ""TEST_VIALE_261026"".""OPOR"" T2
+                FROM ""SBO_VIALE_PRODUCCION"".""PCH1"" T1
+                INNER JOIN ""SBO_VIALE_PRODUCCION"".""OPOR"" T2
                     ON T2.""DocEntry"" = T1.""BaseEntry""
                 WHERE
                     T1.""DocEntry"" = ?

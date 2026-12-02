@@ -63,6 +63,9 @@
     <Compile Include="Models\GoodsReceiptReserveInvoiceResult.cs" />
     <Compile Include="Models\PurchaseOrderHeader.cs" />
     <Compile Include="Models\PurchaseOrderLine.cs" />
+    <Compile Include="Models\RMSCancellationLogData.cs" />
+    <Compile Include="Models\RMSCancellationPaymentLogData.cs" />
+    <Compile Include="Models\RMSCancelledDocumentData.cs" />
     <Compile Include="Models\RMSDownPaymentAddressData.cs" />
     <Compile Include="Models\RMSDownPaymentCustomerData.cs" />
     <Compile Include="Models\RMSDownPaymentData.cs" />
@@ -77,12 +80,15 @@
     <Compile Include="Models\StockTransferResult.cs" />
     <Compile Include="Models\VoucherHeader.cs" />
     <Compile Include="Models\VoucherLine.cs" />
+    <Compile Include="Processors\DocumentCancellationProcessor.cs" />
     <Compile Include="Processors\DownPaymentIntegrationProcessor.cs" />
     <Compile Include="Processors\GoodsReceiptReserveInvoiceIntegrationProcessor.cs" />
     <Compile Include="Processors\StockTransferIntegrationProcessor.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Repositories\GoodsReceiptReserveInvoiceLogRepository.cs" />
+    <Compile Include="Repositories\RMSCancellationLogRepository.cs" />
+    <Compile Include="Repositories\RMSCancelledDocumentRepository.cs" />
     <Compile Include="Repositories\RMSDownPaymentLogRepository.cs" />
     <Compile Include="Repositories\RMSDownPaymentRepository.cs" />
     <Compile Include="Repositories\SapGoodsReceiptReserveInvoiceRepository.cs" />
@@ -91,6 +97,7 @@
     <Compile Include="SAPCONN.cs" />
     <Compile Include="Sap\SapBusinessPartnerClient.cs" />
     <Compile Include="Sap\SapDiApiClient.cs" />
+    <Compile Include="Sap\SapDocumentCancellationClient.cs" />
     <Compile Include="Sap\SapDownPaymentClient.cs" />
     <Compile Include="Sap\SapGoodsReceiptClient.cs" />
     <Compile Include="Sap\SapGoodsReceiptReserveInvoiceClient.cs" />

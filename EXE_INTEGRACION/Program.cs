@@ -23,60 +23,65 @@ namespace EXE_INTEGRACION
             //Log.Info("ServicioIntegracion iniciado.");
             try
             {
-                //--------- MIGRAR ORDENES DE COMPRA SOL --------//
-                using (var sap = new SapDiApiClient())
-                {
-                    var repository = new RmsRepository();
-                    var processor = new IntegrationProcessor(repository, sap);
-                    processor.RunOC();
-                }
+                ////--------- MIGRAR ORDENES DE COMPRA SOL --------//
+                //using (var sap = new SapDiApiClient())
+                //{
+                //    var repository = new RmsRepository();
+                //    var processor = new IntegrationProcessor(repository, sap);
+                //    processor.RunOC();
+                //}
 
-                //--------- MIGRAR ORDENES DE COMPRA USD --------// CON ALERTA CONTAB
-                using (var sap = new SapDiApiClient())
-                {
-                    var repository = new RmsRepository();
-                    var processor = new IntegrationProcessor(repository, sap);
-                    processor.RunOC_ME();
-                }
+                ////--------- MIGRAR ORDENES DE COMPRA USD --------// CON ALERTA CONTAB
+                //using (var sap = new SapDiApiClient())
+                //{
+                //    var repository = new RmsRepository();
+                //    var processor = new IntegrationProcessor(repository, sap);
+                //    processor.RunOC_ME();
+                //}
 
-                //--------- MIGRAR ENTRADA DE MERCACIAS POR COMPRA SOL --------//
-                using (var sapVoucher = new SapGoodsReceiptClient())
-                {
-                    var repositoryVoucher = new RmsVoucherRepository();
-                    var procesorVoucher = new VoucherIntegrationProcessor(repositoryVoucher, sapVoucher);
-                    procesorVoucher.RunEM();
-                }
+                ////--------- MIGRAR ENTRADA DE MERCACIAS POR COMPRA SOL --------//
+                //using (var sapVoucher = new SapGoodsReceiptClient())
+                //{
+                //    var repositoryVoucher = new RmsVoucherRepository();
+                //    var procesorVoucher = new VoucherIntegrationProcessor(repositoryVoucher, sapVoucher);
+                //    procesorVoucher.RunEM();
+                //}
 
-                //--------- REGISTRAR ENTRADAS DE MERCANCIAS POR FACTURA RESERVA IMPORTACIONES --------//   CON ALERTA CONTAB
-                using (var client = new SapGoodsReceiptReserveInvoiceClient())
-                //using (var repository = new SapGoodsReceiptReserveInvoiceRepository())
-                {
-                    var repository = new SapGoodsReceiptReserveInvoiceRepository();
-                    var log = new GoodsReceiptReserveInvoiceLogRepository();
-                    var rmsVoucherRepository = new RmsVoucherRepository();
-                    var processor = new GoodsReceiptReserveInvoiceIntegrationProcessor(repository, client, log, rmsVoucherRepository);
-                    processor.Run_EntradaMercancia_FR();
-                }
 
-                //--------- REGISTRAR TRANSFERENCIA DE STOCK POR ENTRADA MERCABCIA IMPORTACIONES --------//
-                using (var sapTransf = new SapStockTransferClient())
-                {
-                    var sapRepository = new SapStockTransferRepository();
-                    var logRepository = new StockTransferLogRepository();
-                    var processor = new StockTransferIntegrationProcessor(sapRepository, sapTransf, logRepository);
-                    processor.RunImportTransfers();
-                }
+                ////--------- REGISTRAR ENTRADAS DE MERCANCIAS POR FACTURA RESERVA IMPORTACIONES --------//   CON ALERTA CONTAB
+                //using (var client = new SapGoodsReceiptReserveInvoiceClient())
+                //{
+                //    var repository = new SapGoodsReceiptReserveInvoiceRepository();
+                //    var log = new GoodsReceiptReserveInvoiceLogRepository();
+                //    var rmsVoucherRepository = new RmsVoucherRepository();
+                //    var processor = new GoodsReceiptReserveInvoiceIntegrationProcessor(repository, client, log, rmsVoucherRepository);
+                //    processor.Run_EntradaMercancia_FR();
+                //}
 
-                //--------- MIGRAR FACTURA DE ANTICIPO --------//
-                using (var sapBusinessPartner = new SapBusinessPartnerClient())
-                {
-                    var repository = new RMSDownPaymentRepository();
-                    var logRepository = new RMSDownPaymentLogRepository();
-                    //var sapClient = new SapDownPaymentClient();
-                    var processor = new DownPaymentIntegrationProcessor(repository, logRepository, sapBusinessPartner);
-                    processor.RunFacturasAnticipos();
-                }
+                ////--------- REGISTRAR TRANSFERENCIA DE STOCK POR ENTRADA MERCABCIA IMPORTACIONES --------//
+                //using (var sapTransf = new SapStockTransferClient())
+                //{
+                //    var sapRepository = new SapStockTransferRepository();
+                //    var logRepository = new StockTransferLogRepository();
+                //    var processor = new StockTransferIntegrationProcessor(sapRepository, sapTransf, logRepository);
+                //    processor.RunImportTransfers();
+                //}
 
+                ////--------- MIGRAR FACTURA DE ANTICIPO --------//
+                //using (var sapBusinessPartner = new SapBusinessPartnerClient())
+                //{
+                //    var repository = new RMSDownPaymentRepository();
+                //    var logRepository = new RMSDownPaymentLogRepository();
+                //    var processor = new DownPaymentIntegrationProcessor(repository, logRepository, sapBusinessPartner);
+                //    processor.RunFacturasAnticipos();
+                //}
+
+
+                //--------- ANULAR DOCUMENTOS EN SAP --------//
+                var repository_cancell = new RMSCancelledDocumentRepository();
+                var logRepository_cancell = new RMSCancellationLogRepository();
+                var processor_cancell = new DocumentCancellationProcessor(repository_cancell, logRepository_cancell);
+                processor_cancell.ProcesarDocumentosAnulados();
 
 
 

@@ -210,8 +210,8 @@ namespace EXE_INTEGRACION.Data
                 string query = $@"
                 SELECT 
                     V.VoucherNo,V.ReceiveDate
-                FROM [Retaildata_Pruebas].[dbo].VOUCHER V
-                INNER JOIN [Retaildata_Pruebas].[dbo].PO P ON P.POId=V.POId
+                FROM [Retaildata].[dbo].VOUCHER V
+                INNER JOIN [Retaildata].[dbo].PO P ON P.POId=V.POId
                 WHERE P.PONo IN ({inClause})
                   AND V.VoucherNo IS NOT NULL
                 ORDER BY V.ReceiveDate, V.VoucherNo";

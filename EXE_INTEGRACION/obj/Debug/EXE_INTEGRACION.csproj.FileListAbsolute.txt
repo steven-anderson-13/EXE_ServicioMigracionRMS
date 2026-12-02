@@ -23,6 +23,7 @@ C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGR
 C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\log4net.xml
 C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\Newtonsoft.Json.xml
 C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\bin\Debug\RestSharp.xml
+C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.AssemblyReference.cache
 C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\Interop.SAPbobsCOM.dll
 C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.ResolveComReference.cache
 C:\Users\Administrator\Documents\Projects Steven 2026\EXE_INTEGRACION\EXE_INTEGRACION\obj\Debug\EXE_INTEGRACION.csproj.CoreCompileInputs.cache

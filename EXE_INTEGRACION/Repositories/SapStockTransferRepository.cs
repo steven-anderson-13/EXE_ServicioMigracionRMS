@@ -23,7 +23,7 @@ namespace EXE_INTEGRACION.Repositories
             {
                 using (OdbcCommand cmd = conn.CreateCommand())
                 {
-                    cmd.CommandText = @"CALL ""TEST_VIALE_261026"".""SP_VIA_ObtenerEntradasImportacionCosteadas"" (?, ?)";
+                    cmd.CommandText = @"CALL ""SBO_VIALE_PRODUCCION"".""SP_VIA_ObtenerEntradasImportacionCosteadas"" (?, ?)";
 
                     cmd.CommandType = CommandType.Text;
 
@@ -59,7 +59,7 @@ namespace EXE_INTEGRACION.Repositories
             {
                 using (OdbcCommand cmd = conn.CreateCommand())
                 {
-                    cmd.CommandText = @"CALL ""TEST_VIALE_261026"".""SP_VIA_ObtenerDetalleEntradaImportacion"" (?)";
+                    cmd.CommandText = @"CALL ""SBO_VIALE_PRODUCCION"".""SP_VIA_ObtenerDetalleEntradaImportacion"" (?)";
                     cmd.CommandType = CommandType.Text;
 
                     // Los parámetros ODBC se envían por posición.

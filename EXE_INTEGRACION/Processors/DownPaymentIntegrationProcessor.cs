@@ -18,7 +18,6 @@ namespace EXE_INTEGRACION.Processors
     {
         private readonly RMSDownPaymentRepository _repository;
         private readonly RMSDownPaymentLogRepository _logRepository;
-        //private readonly SapDownPaymentClient _sapClient;
         private readonly SapBusinessPartnerClient _sapBusinessPartnerClient;
         private  Company _company;
 
@@ -26,7 +25,6 @@ namespace EXE_INTEGRACION.Processors
         {
             _repository = repository;
             _logRepository = logRepository;
-            //_sapClient = sapClient;
             _sapBusinessPartnerClient = sapBusinessPartnerClient;
         }
 
